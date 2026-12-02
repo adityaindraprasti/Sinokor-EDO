@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-02",
- "diperbarui": "15:51",
+ "diperbarui": "15:56",
  "items": [
   {
    "bl": "SNKO020261104299",
@@ -71,56 +71,6 @@
    "bl": "SNKO020261108635",
    "tahap": "Diproses",
    "jam": "15:45"
-  },
-  {
-   "bl": "SNKO020261116798",
-   "tahap": "Diproses",
-   "jam": "15:46"
-  },
-  {
-   "bl": "SNKO020261110298",
-   "tahap": "Diproses",
-   "jam": "15:46"
-  },
-  {
-   "bl": "SNKO190261004072",
-   "tahap": "Diproses",
-   "jam": "15:47"
-  },
-  {
-   "bl": "SNKO020261104253",
-   "tahap": "Diproses",
-   "jam": "15:47"
-  },
-  {
-   "bl": "SNKO190261100179",
-   "tahap": "Diproses",
-   "jam": "15:48"
-  },
-  {
-   "bl": "SNKO010261011541",
-   "tahap": "Diproses",
-   "jam": "15:49"
-  },
-  {
-   "bl": "SNKO020261109456",
-   "tahap": "Diproses",
-   "jam": "15:49"
-  },
-  {
-   "bl": "SNKO020261102145",
-   "tahap": "Diproses",
-   "jam": "15:50"
-  },
-  {
-   "bl": "SNKO010261100373",
-   "tahap": "Diproses",
-   "jam": "15:50"
-  },
-  {
-   "bl": "SNKO020261112803",
-   "tahap": "Diproses",
-   "jam": "15:51"
   },
   {
    "bl": "SNKO020261100043",
@@ -886,6 +836,56 @@
    "bl": "SNKO020261104746",
    "tahap": "Selesai",
    "jam": "15:47"
+  },
+  {
+   "bl": "SNKO020261104253",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO190261100179",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO010261011541",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO020261116798",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO020261110298",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO190261004072",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO020261109456",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO010261100373",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO020261112803",
+   "tahap": "Selesai",
+   "jam": "15:56"
+  },
+  {
+   "bl": "SNKO020261102145",
+   "tahap": "Selesai",
+   "jam": "15:56"
   }
  ]
 }
