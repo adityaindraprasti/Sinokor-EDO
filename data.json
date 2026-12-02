@@ -1,66 +1,66 @@
 {
  "tanggal": "2026-12-02",
- "diperbarui": "10:10",
+ "diperbarui": "10:15",
  "items": [
-  {
-   "bl": "SNKO101261100148",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO190261003311",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO020261102671",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO190261003307",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO020261108146",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO190261100092",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO020261100129",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO190261003404",
-   "tahap": "Diterima",
-   "jam": "10:08"
-  },
-  {
-   "bl": "SNKO010261104639",
-   "tahap": "Diterima",
-   "jam": "10:10"
-  },
-  {
-   "bl": "SNKO190261100906",
-   "tahap": "Diterima",
-   "jam": "10:10"
-  },
-  {
-   "bl": "SNKO010261101503",
-   "tahap": "Diterima",
-   "jam": "10:10"
-  },
   {
    "bl": "SNKO020261105491",
    "tahap": "Diproses",
    "jam": "09:30"
+  },
+  {
+   "bl": "SNKO190261003404",
+   "tahap": "Diproses",
+   "jam": "10:10"
+  },
+  {
+   "bl": "SNKO020261108146",
+   "tahap": "Diproses",
+   "jam": "10:10"
+  },
+  {
+   "bl": "SNKO190261100092",
+   "tahap": "Diproses",
+   "jam": "10:10"
+  },
+  {
+   "bl": "SNKO190261003307",
+   "tahap": "Diproses",
+   "jam": "10:11"
+  },
+  {
+   "bl": "SNKO010261104639",
+   "tahap": "Diproses",
+   "jam": "10:11"
+  },
+  {
+   "bl": "SNKO190261003311",
+   "tahap": "Diproses",
+   "jam": "10:12"
+  },
+  {
+   "bl": "SNKO020261102671",
+   "tahap": "Diproses",
+   "jam": "10:13"
+  },
+  {
+   "bl": "SNKO190261100906",
+   "tahap": "Diproses",
+   "jam": "10:13"
+  },
+  {
+   "bl": "SNKO010261101503",
+   "tahap": "Diproses",
+   "jam": "10:14"
+  },
+  {
+   "bl": "SNKO101261100148",
+   "tahap": "Diproses",
+   "jam": "10:14"
+  },
+  {
+   "bl": "SNKO020261100129",
+   "tahap": "Diproses",
+   "jam": "10:15"
   },
   {
    "bl": "SNKO020261100043",
