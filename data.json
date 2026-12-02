@@ -1,11 +1,11 @@
 {
  "tanggal": "2026-12-02",
- "diperbarui": "15:41",
+ "diperbarui": "15:46",
  "items": [
   {
    "bl": "SNKO020261104299",
    "tahap": "Diterima",
-   "jam": "15:39"
+   "jam": "15:45"
   },
   {
    "bl": "SNKO020261023799",
@@ -58,19 +58,74 @@
    "jam": "14:21"
   },
   {
-   "bl": "SNKO020261108635",
-   "tahap": "Diproses",
-   "jam": "15:39"
-  },
-  {
    "bl": "SNKO020261111246",
    "tahap": "Diproses",
-   "jam": "15:39"
+   "jam": "15:45"
   },
   {
    "bl": "SNKO011261100776",
    "tahap": "Diproses",
-   "jam": "15:39"
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261108635",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261104253",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO190261100179",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO010261011541",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261109456",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261102145",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO010261100373",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261112803",
+   "tahap": "Diproses",
+   "jam": "15:45"
+  },
+  {
+   "bl": "SNKO020261116798",
+   "tahap": "Diproses",
+   "jam": "15:46"
+  },
+  {
+   "bl": "SNKO020261110298",
+   "tahap": "Diproses",
+   "jam": "15:46"
+  },
+  {
+   "bl": "SNKO190261004072",
+   "tahap": "Diproses",
+   "jam": "15:46"
+  },
+  {
+   "bl": "SNKO020261104746",
+   "tahap": "Diproses",
+   "jam": "15:46"
   },
   {
    "bl": "SNKO020261100043",
