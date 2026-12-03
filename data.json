@@ -1,7 +1,12 @@
 {
  "tanggal": "2026-12-03",
- "diperbarui": "11:07",
+ "diperbarui": "11:12",
  "items": [
+  {
+   "bl": "SNKO020261107392",
+   "tahap": "Diterima",
+   "jam": "11:12"
+  },
   {
    "bl": "SNKO010261008266",
    "tahap": "Diproses",
@@ -10,12 +15,12 @@
   {
    "bl": "SNKO010261104054",
    "tahap": "Diproses",
-   "jam": "11:07"
+   "jam": "11:08"
   },
   {
    "bl": "SNKO010261104052",
    "tahap": "Diproses",
-   "jam": "11:07"
+   "jam": "11:08"
   },
   {
    "bl": "SNKO020261104299",
