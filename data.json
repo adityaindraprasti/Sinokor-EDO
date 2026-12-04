@@ -1,52 +1,7 @@
 {
  "tanggal": "2026-12-04",
- "diperbarui": "17:41",
+ "diperbarui": "17:46",
  "items": [
-  {
-   "bl": "SNKO010261004308",
-   "tahap": "Diproses",
-   "jam": "11:30"
-  },
-  {
-   "bl": "SNKO010261102480",
-   "tahap": "Diproses",
-   "jam": "11:30"
-  },
-  {
-   "bl": "SNKO010261104495",
-   "tahap": "Diproses",
-   "jam": "13:13"
-  },
-  {
-   "bl": "SNKO010261100769",
-   "tahap": "Diproses",
-   "jam": "13:15"
-  },
-  {
-   "bl": "SNKO020261107713",
-   "tahap": "Diproses",
-   "jam": "14:09"
-  },
-  {
-   "bl": "SNKO010261100720",
-   "tahap": "Diproses",
-   "jam": "14:29"
-  },
-  {
-   "bl": "SNKO011260902401",
-   "tahap": "Diproses",
-   "jam": "14:30"
-  },
-  {
-   "bl": "SNKO020261118424",
-   "tahap": "Diproses",
-   "jam": "14:30"
-  },
-  {
-   "bl": "SNKO020261103602",
-   "tahap": "Diproses",
-   "jam": "14:49"
-  },
   {
    "bl": "SNKO011261102060",
    "tahap": "Diproses",
@@ -76,11 +31,6 @@
    "bl": "SNKO010261102271",
    "tahap": "Diproses",
    "jam": "17:34"
-  },
-  {
-   "bl": "SNKO010261102544",
-   "tahap": "Diproses",
-   "jam": "17:41"
   },
   {
    "bl": "SNKO020261107444",
@@ -1021,6 +971,56 @@
    "bl": "SNKO010261102594",
    "tahap": "Selesai",
    "jam": "17:40"
+  },
+  {
+   "bl": "SNKO010261102544",
+   "tahap": "Selesai",
+   "jam": "17:41"
+  },
+  {
+   "bl": "SNKO010261102480",
+   "tahap": "Selesai",
+   "jam": "17:41"
+  },
+  {
+   "bl": "SNKO020261107713",
+   "tahap": "Selesai",
+   "jam": "17:42"
+  },
+  {
+   "bl": "SNKO020261118424",
+   "tahap": "Selesai",
+   "jam": "17:42"
+  },
+  {
+   "bl": "SNKO010261004308",
+   "tahap": "Selesai",
+   "jam": "17:43"
+  },
+  {
+   "bl": "SNKO010261104495",
+   "tahap": "Selesai",
+   "jam": "17:43"
+  },
+  {
+   "bl": "SNKO010261100769",
+   "tahap": "Selesai",
+   "jam": "17:44"
+  },
+  {
+   "bl": "SNKO010261100720",
+   "tahap": "Selesai",
+   "jam": "17:44"
+  },
+  {
+   "bl": "SNKO011260902401",
+   "tahap": "Selesai",
+   "jam": "17:45"
+  },
+  {
+   "bl": "SNKO020261103602",
+   "tahap": "Selesai",
+   "jam": "17:45"
   }
  ]
 }
