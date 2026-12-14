@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-14",
- "diperbarui": "13:44",
+ "diperbarui": "13:49",
  "items": [
   {
    "bl": "SNKO190261102964",
@@ -9,56 +9,6 @@
   },
   {
    "bl": "SNKO020261114516",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261126169",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261114654",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261200261",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO011260901938",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO010261007404",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261124210",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261127650",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261121603",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261127510",
-   "tahap": "Diproses",
-   "jam": "13:42"
-  },
-  {
-   "bl": "SNKO020261127648",
    "tahap": "Diproses",
    "jam": "13:42"
   },
@@ -81,6 +31,56 @@
    "bl": "SNKO020261129910",
    "tahap": "Diproses",
    "jam": "13:44"
+  },
+  {
+   "bl": "SNKO020261126169",
+   "tahap": "Diproses",
+   "jam": "13:45"
+  },
+  {
+   "bl": "SNKO020261114654",
+   "tahap": "Diproses",
+   "jam": "13:45"
+  },
+  {
+   "bl": "SNKO020261200261",
+   "tahap": "Diproses",
+   "jam": "13:46"
+  },
+  {
+   "bl": "SNKO011260901938",
+   "tahap": "Diproses",
+   "jam": "13:46"
+  },
+  {
+   "bl": "SNKO010261007404",
+   "tahap": "Diproses",
+   "jam": "13:47"
+  },
+  {
+   "bl": "SNKO020261124210",
+   "tahap": "Diproses",
+   "jam": "13:47"
+  },
+  {
+   "bl": "SNKO020261127650",
+   "tahap": "Diproses",
+   "jam": "13:48"
+  },
+  {
+   "bl": "SNKO020261121603",
+   "tahap": "Diproses",
+   "jam": "13:48"
+  },
+  {
+   "bl": "SNKO020261127510",
+   "tahap": "Diproses",
+   "jam": "13:49"
+  },
+  {
+   "bl": "SNKO020261127648",
+   "tahap": "Diproses",
+   "jam": "13:49"
   },
   {
    "bl": "SNKO101261100033",
