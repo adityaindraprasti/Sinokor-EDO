@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-15",
- "diperbarui": "11:11",
+ "diperbarui": "11:16",
  "items": [
   {
    "bl": "SNKO020261116168",
@@ -23,34 +23,9 @@
    "jam": "11:06"
   },
   {
-   "bl": "SNKO020261101412",
-   "tahap": "Diproses",
-   "jam": "11:06"
-  },
-  {
-   "bl": "SNKO020261116004",
-   "tahap": "Diproses",
-   "jam": "11:06"
-  },
-  {
    "bl": "SNKO020261018197",
    "tahap": "Diproses",
    "jam": "11:07"
-  },
-  {
-   "bl": "SNKO010261109267",
-   "tahap": "Diproses",
-   "jam": "11:08"
-  },
-  {
-   "bl": "SNKO010261103900",
-   "tahap": "Diproses",
-   "jam": "11:08"
-  },
-  {
-   "bl": "SNKO020261025081",
-   "tahap": "Diproses",
-   "jam": "11:09"
   },
   {
    "bl": "SNKO010261106431",
@@ -58,29 +33,19 @@
    "jam": "11:09"
   },
   {
-   "bl": "SNKO010260911504",
-   "tahap": "Diproses",
-   "jam": "11:09"
-  },
-  {
-   "bl": "SNKO190261004012",
-   "tahap": "Diproses",
-   "jam": "11:10"
-  },
-  {
-   "bl": "SNKO190261200611",
-   "tahap": "Diproses",
-   "jam": "11:11"
-  },
-  {
    "bl": "SNKO010261106429",
    "tahap": "Diproses",
-   "jam": "11:11"
+   "jam": "11:14"
   },
   {
-   "bl": "SNKO020261126135",
+   "bl": "SNKO020261116004",
    "tahap": "Diproses",
-   "jam": "11:11"
+   "jam": "11:14"
+  },
+  {
+   "bl": "SNKO020261101412",
+   "tahap": "Diproses",
+   "jam": "11:14"
   },
   {
    "bl": "SNKO010261108449",
@@ -306,6 +271,41 @@
    "bl": "SNKO010261109503",
    "tahap": "Selesai",
    "jam": "11:08"
+  },
+  {
+   "bl": "SNKO010261109267",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO190261004012",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO190261200611",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO020261126135",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO010261103900",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO020261025081",
+   "tahap": "Selesai",
+   "jam": "11:12"
+  },
+  {
+   "bl": "SNKO010260911504",
+   "tahap": "Selesai",
+   "jam": "11:12"
   }
  ]
 }
