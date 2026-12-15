@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-15",
- "diperbarui": "10:46",
+ "diperbarui": "10:51",
  "items": [
   {
    "bl": "SNKO020261116168",
@@ -8,49 +8,29 @@
    "jam": "10:01"
   },
   {
-   "bl": "SNKO020261105715",
+   "bl": "SNKO020261101412",
    "tahap": "Diproses",
-   "jam": "10:41"
+   "jam": "10:49"
   },
   {
-   "bl": "SNKO020261121923",
+   "bl": "SNKO020261101414",
    "tahap": "Diproses",
-   "jam": "10:42"
+   "jam": "10:49"
   },
   {
-   "bl": "SNKO020261105716",
+   "bl": "SNKO010261108738",
    "tahap": "Diproses",
-   "jam": "10:43"
+   "jam": "10:50"
   },
   {
-   "bl": "SNKO020261120494",
+   "bl": "SNKO020261101534",
    "tahap": "Diproses",
-   "jam": "10:43"
+   "jam": "10:50"
   },
   {
-   "bl": "SNKO020261024158",
+   "bl": "SNKO020261116004",
    "tahap": "Diproses",
-   "jam": "10:44"
-  },
-  {
-   "bl": "SNKO020261128943",
-   "tahap": "Diproses",
-   "jam": "10:44"
-  },
-  {
-   "bl": "SNKO022261101195",
-   "tahap": "Diproses",
-   "jam": "10:45"
-  },
-  {
-   "bl": "SNKO010261109650",
-   "tahap": "Diproses",
-   "jam": "10:45"
-  },
-  {
-   "bl": "SNKO010261107566",
-   "tahap": "Diproses",
-   "jam": "10:45"
+   "jam": "10:51"
   },
   {
    "bl": "SNKO010261108449",
@@ -221,6 +201,51 @@
    "bl": "SNKO020261114514",
    "tahap": "Selesai",
    "jam": "10:42"
+  },
+  {
+   "bl": "SNKO020261121923",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO010261109650",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO010261107566",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO020261105715",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO020261105716",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO020261120494",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO020261024158",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO020261128943",
+   "tahap": "Selesai",
+   "jam": "10:47"
+  },
+  {
+   "bl": "SNKO022261101195",
+   "tahap": "Selesai",
+   "jam": "10:47"
   }
  ]
 }
