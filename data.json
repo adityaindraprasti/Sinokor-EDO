@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-18",
- "diperbarui": "11:24",
+ "diperbarui": "11:49",
  "items": [
   {
    "bl": "SNKO010261104908",
@@ -23,19 +23,94 @@
    "jam": "11:06"
   },
   {
-   "bl": "SNKO020261127580",
+   "bl": "SNKO010261109125",
    "tahap": "Diproses",
-   "jam": "11:13"
+   "jam": "11:46"
   },
   {
-   "bl": "SNKO011261102650",
+   "bl": "SNKO010261109126",
    "tahap": "Diproses",
-   "jam": "11:13"
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261000598",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO020261130524",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261103727",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261109048",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261106755",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261201953",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO010261200511",
+   "tahap": "Diproses",
+   "jam": "11:46"
+  },
+  {
+   "bl": "SNKO020261127580",
+   "tahap": "Diproses",
+   "jam": "11:47"
   },
   {
    "bl": "SNKO020261122405",
    "tahap": "Diproses",
-   "jam": "11:13"
+   "jam": "11:47"
+  },
+  {
+   "bl": "SNKO011261102650",
+   "tahap": "Diproses",
+   "jam": "11:47"
+  },
+  {
+   "bl": "SNKO020261117939",
+   "tahap": "Diproses",
+   "jam": "11:47"
+  },
+  {
+   "bl": "SNKO010261109496",
+   "tahap": "Diproses",
+   "jam": "11:47"
+  },
+  {
+   "bl": "SNKO020261200112",
+   "tahap": "Diproses",
+   "jam": "11:47"
+  },
+  {
+   "bl": "SNKO020261127644",
+   "tahap": "Diproses",
+   "jam": "11:48"
+  },
+  {
+   "bl": "SNKO010261109127",
+   "tahap": "Diproses",
+   "jam": "11:48"
+  },
+  {
+   "bl": "SNKO010261106767",
+   "tahap": "Diproses",
+   "jam": "11:48"
   },
   {
    "bl": "SNKO101261000112",
@@ -136,6 +211,11 @@
    "bl": "SNKO010261100924",
    "tahap": "Selesai",
    "jam": "11:22"
+  },
+  {
+   "bl": "SNKO010261107077",
+   "tahap": "Selesai",
+   "jam": "11:47"
   }
  ]
 }
