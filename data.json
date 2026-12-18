@@ -1,7 +1,22 @@
 {
  "tanggal": "2026-12-18",
- "diperbarui": "14:29",
+ "diperbarui": "14:34",
  "items": [
+  {
+   "bl": "SNKO020261100933",
+   "tahap": "Diterima",
+   "jam": "14:31"
+  },
+  {
+   "bl": "SNKO020261123788",
+   "tahap": "Diterima",
+   "jam": "14:31"
+  },
+  {
+   "bl": "SNKO020261100394",
+   "tahap": "Diterima",
+   "jam": "14:31"
+  },
   {
    "bl": "SNKO010261104908",
    "tahap": "Diproses",
@@ -58,59 +73,34 @@
    "jam": "14:14"
   },
   {
-   "bl": "SNKO020261127580",
-   "tahap": "Diproses",
-   "jam": "14:24"
-  },
-  {
-   "bl": "SNKO020261122405",
-   "tahap": "Diproses",
-   "jam": "14:24"
-  },
-  {
-   "bl": "SNKO011261102650",
-   "tahap": "Diproses",
-   "jam": "14:24"
-  },
-  {
-   "bl": "SNKO020261100934",
-   "tahap": "Diproses",
-   "jam": "14:25"
-  },
-  {
-   "bl": "SNKO020261119054",
-   "tahap": "Diproses",
-   "jam": "14:26"
-  },
-  {
-   "bl": "SNKO020261110126",
-   "tahap": "Diproses",
-   "jam": "14:26"
-  },
-  {
-   "bl": "SNKO020261128933",
-   "tahap": "Diproses",
-   "jam": "14:27"
-  },
-  {
-   "bl": "SNKO011261102463",
-   "tahap": "Diproses",
-   "jam": "14:27"
-  },
-  {
-   "bl": "SNKO020261129733",
-   "tahap": "Diproses",
-   "jam": "14:27"
-  },
-  {
    "bl": "SNKO010261108374",
    "tahap": "Diproses",
-   "jam": "14:28"
+   "jam": "14:30"
   },
   {
    "bl": "SNKO010261004311",
    "tahap": "Diproses",
-   "jam": "14:29"
+   "jam": "14:30"
+  },
+  {
+   "bl": "SNKO011261102463",
+   "tahap": "Diproses",
+   "jam": "14:31"
+  },
+  {
+   "bl": "SNKO020261122405",
+   "tahap": "Diproses",
+   "jam": "14:31"
+  },
+  {
+   "bl": "SNKO020261127580",
+   "tahap": "Diproses",
+   "jam": "14:31"
+  },
+  {
+   "bl": "SNKO011261102650",
+   "tahap": "Diproses",
+   "jam": "14:31"
   },
   {
    "bl": "SNKO101261000112",
@@ -636,6 +626,31 @@
    "bl": "SNKO010261107308",
    "tahap": "Selesai",
    "jam": "14:21"
+  },
+  {
+   "bl": "SNKO020261119054",
+   "tahap": "Selesai",
+   "jam": "14:30"
+  },
+  {
+   "bl": "SNKO020261110126",
+   "tahap": "Selesai",
+   "jam": "14:30"
+  },
+  {
+   "bl": "SNKO020261128933",
+   "tahap": "Selesai",
+   "jam": "14:30"
+  },
+  {
+   "bl": "SNKO020261129733",
+   "tahap": "Selesai",
+   "jam": "14:30"
+  },
+  {
+   "bl": "SNKO020261100934",
+   "tahap": "Selesai",
+   "jam": "14:30"
   }
  ]
 }
