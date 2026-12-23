@@ -1,7 +1,22 @@
 {
  "tanggal": "2026-12-23",
- "diperbarui": "11:54",
+ "diperbarui": "13:54",
  "items": [
+  {
+   "bl": "SNKO061261200164",
+   "tahap": "Diterima",
+   "jam": "13:51"
+  },
+  {
+   "bl": "SNKO061261200206",
+   "tahap": "Diterima",
+   "jam": "13:51"
+  },
+  {
+   "bl": "SNKO061261200167",
+   "tahap": "Diterima",
+   "jam": "13:51"
+  },
   {
    "bl": "SNKO03B261101131",
    "tahap": "Diproses",
@@ -106,6 +121,11 @@
    "bl": "SNKO020261207019",
    "tahap": "Selesai",
    "jam": "11:52"
+  },
+  {
+   "bl": "SNKO061261200136",
+   "tahap": "Selesai",
+   "jam": "13:53"
   }
  ]
 }
