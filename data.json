@@ -1,6 +1,6 @@
 {
  "tanggal": "2026-12-30",
- "diperbarui": "14:35",
+ "diperbarui": "14:40",
  "items": [
   {
    "bl": "SNKO010261200479",
@@ -11,26 +11,6 @@
    "bl": "SNKO020261128639",
    "tahap": "Diproses",
    "jam": "13:41"
-  },
-  {
-   "bl": "SNKO020261205968",
-   "tahap": "Diproses",
-   "jam": "14:34"
-  },
-  {
-   "bl": "SNKO020261203155",
-   "tahap": "Diproses",
-   "jam": "14:34"
-  },
-  {
-   "bl": "SNKO020261204238",
-   "tahap": "Diproses",
-   "jam": "14:34"
-  },
-  {
-   "bl": "SNKO020261205982",
-   "tahap": "Diproses",
-   "jam": "14:34"
   },
   {
    "bl": "SNKO020261210236",
@@ -46,6 +26,26 @@
    "bl": "SNKO020261203150",
    "tahap": "Diproses",
    "jam": "14:35"
+  },
+  {
+   "bl": "SNKO020261205968",
+   "tahap": "Diproses",
+   "jam": "14:36"
+  },
+  {
+   "bl": "SNKO020261203155",
+   "tahap": "Diproses",
+   "jam": "14:36"
+  },
+  {
+   "bl": "SNKO020261204238",
+   "tahap": "Diproses",
+   "jam": "14:36"
+  },
+  {
+   "bl": "SNKO020261205982",
+   "tahap": "Diproses",
+   "jam": "14:37"
   },
   {
    "bl": "SNKO020261206638",
